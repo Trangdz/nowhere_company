@@ -3,7 +3,7 @@ include("../db.php");
 
 if (isset($_POST['register'])) {
     $username = trim($_POST['username']);
-    $password = trim($_POST['password']);
+    $password = trim($_POST['pascsfdcsdcsword']);
     $email = trim($_POST['email']);
     $role = 'user';
 

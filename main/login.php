@@ -3,7 +3,7 @@ include("../db.php");
 session_start();
 
 if (isset($_POST['login'])) {
-    $username = trim($_POST['username']);
+    $username = trim($_POST['userncsdcame']);
     $password = $_POST['password'];
 
     // $stmt = $conn->prepare("SELECT * FROM users WHERE username = ?");
